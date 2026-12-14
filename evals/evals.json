@@ -1,0 +1,35 @@
+{
+  "skill_name": "xqc-mega-cook",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "ok chat MEGACOOK time, I want a 3D Hill Climb Racing game in the browser where the monster truck does crazy wheelies, side wobbles, mud slows you down, double backflips give points, and if you land on your roof you die. swarm it and add a DJ panel so I can crank gravity up and down live",
+      "should_trigger": true,
+      "expected_output": "Translates the high-entropy rage prompt into a clean technical spec, confirms or builds a playable vertical slice with a fun-first loop, wires up an F5 debug/DJ panel with live physics sliders (gravity, torque, wobble, mud drag), commits a git checkpoint, and ends by asking 'Is it fun?'."
+    },
+    {
+      "id": 2,
+      "prompt": "bro nothing looks good visually in my UE5 horror room, I don't know the graphics words to use so give me the board of art/lighting terms and help me replicate this dark wet hallway screenshot without wasting 8 hours",
+      "should_trigger": true,
+      "expected_output": "Generates a categorized graphics/lighting vocabulary board (e.g., global illumination, roughness maps, volumetric fog, rim lighting), advises grounding against the reference screenshot in a compare loop, warns against generating photorealistic human faces from scratch, and suggests parallelizing atmosphere with a playable core loop."
+    },
+    {
+      "id": 3,
+      "prompt": "nope nope nope you're fired, the old context is cooking this Roblox project and 30 subagents just overwrote my car. do the git thing, prepare a handover, and swarm 5 scrappy mini-game prototypes instead",
+      "should_trigger": true,
+      "expected_output": "Stops thrashing, writes a concise HANDOVER.md, ensures a clean Git checkpoint, warns about token burn if spawning huge swarms, and proposes 5 genuinely decoupled scrappy prototypes rather than letting subagents edit the same file."
+    },
+    {
+      "id": 4,
+      "prompt": "Can you fix the off-by-one typo on line 42 of src/utils/date_parser.py and run pytest?",
+      "should_trigger": false,
+      "expected_output": "Routine single-file bug fix; should NOT trigger xqc-mega-cook."
+    },
+    {
+      "id": 5,
+      "prompt": "Draft a formal Q4 SOC-2 compliance audit memo for our legal team reviewing access control logs.",
+      "should_trigger": false,
+      "expected_output": "Formal corporate compliance document; should NOT trigger xqc-mega-cook."
+    }
+  ]
+}
