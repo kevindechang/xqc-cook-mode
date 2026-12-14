@@ -1,0 +1,20 @@
+{
+  "name": "xqc-mega-cook",
+  "owner": {
+    "name": "kevindechang"
+  },
+  "metadata": {
+    "description": "An installable high-energy game-development skill for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "xqc-mega-cook",
+      "source": "./",
+      "description": "A high-energy game-development skill for turning rough ideas into playable, reference-driven prototypes with live tuning and safe agent orchestration.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "license": "MIT",
+      "homepage": "https://github.com/kevindechang/xqc-cook-mode"
+    }
+  ]
+}
