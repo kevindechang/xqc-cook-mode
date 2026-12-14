@@ -16,5 +16,6 @@
     "game-dev"
   ],
   "skills": "./skills",
-  "commands": "./commands"
+  "homepage": "https://github.com/kevindechang/xqc-cook-mode",
+  "repository": "https://github.com/kevindechang/xqc-cook-mode"
 }
