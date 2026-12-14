@@ -1,11 +1,13 @@
 {
   "name": "xqc-mega-cook",
+  "owner": {
+    "name": "kevindechang"
+  },
   "description": "High-energy xQc megacooking and vibe-coding plugin for Cursor.",
   "plugins": [
     {
       "name": "xqc-mega-cook",
       "source": "./",
-      "version": "1.0.0",
       "description": "A high-energy game-development skill for turning rough ideas into playable prototypes."
     }
   ]

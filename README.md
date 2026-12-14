@@ -35,13 +35,14 @@ Or from an interactive Claude Code session:
 
 ### OpenAI Codex
 
-Add the repository as a plugin marketplace:
+Add the marketplace and install the plugin:
 
 ```bash
 codex plugin marketplace add kevindechang/xqc-cook-mode
+codex plugin add xqc-mega-cook@xqc-mega-cook
 ```
 
-Then open Codex's Plugins Directory, select the `xqc-mega-cook` marketplace, and install the plugin. Codex also supports the universal Agent Skills installer below.
+You can also install from Codex's Plugins Directory after adding the marketplace, or use the universal Agent Skills installer below.
 
 ### Universal Agent Skills installer
 
@@ -59,7 +60,13 @@ Install through Cursor's plugin flow using `.cursor-plugin/plugin.json`, or use 
 
 ### Google Antigravity
 
-The repository includes an Antigravity plugin manifest and an installation guide at [`.antigravity-plugin/INSTALL.md`](.antigravity-plugin/INSTALL.md). Verify compatibility against the Antigravity version you use.
+Install via the Antigravity CLI:
+
+```bash
+agy plugin install https://github.com/kevindechang/xqc-cook-mode
+```
+
+See [`.antigravity-plugin/INSTALL.md`](.antigravity-plugin/INSTALL.md) for local validation and manual clone instructions.
 
 ## Repository layout
 
