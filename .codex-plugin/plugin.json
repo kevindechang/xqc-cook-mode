@@ -23,6 +23,8 @@
     "longDescription": "Turn chaotic game ideas into playable prototypes. Preserve creative intent, ground work in references, tune gameplay live, and coordinate agents safely.",
     "developerName": "kevindechang",
     "category": "Productivity",
-    "capabilities": ["Write"]
+    "capabilities": ["Write"],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
   }
 }
