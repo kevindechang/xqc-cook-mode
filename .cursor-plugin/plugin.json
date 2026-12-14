@@ -1,0 +1,22 @@
+{
+  "name": "xqc-mega-cook",
+  "displayName": "xQc Mega-Cook",
+  "version": "1.0.0",
+  "description": "A high-energy game-development skill for turning rough ideas into playable prototypes.",
+  "author": {
+    "name": "kevindechang"
+  },
+  "license": "MIT",
+  "category": "Developer Tools",
+  "keywords": [
+    "xqc",
+    "vibecoding",
+    "megacook",
+    "swarm",
+    "cursor",
+    "game-dev"
+  ],
+  "skills": "./skills",
+  "commands": "./commands",
+  "rules": "./rules"
+}
