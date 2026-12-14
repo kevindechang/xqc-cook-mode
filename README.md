@@ -77,7 +77,7 @@ See [`.antigravity-plugin/INSTALL.md`](.antigravity-plugin/INSTALL.md) for local
 ├── .claude-plugin/
 ├── .codex-plugin/plugin.json
 ├── .cursor-plugin/
-├── .github/workflows/validate.yml
+├── assets/icon.png
 ├── commands/megacook.md
 ├── evals/evals.json
 ├── rules/xqc-mega-cook.mdc
@@ -92,8 +92,6 @@ See [`.antigravity-plugin/INSTALL.md`](.antigravity-plugin/INSTALL.md) for local
 ```bash
 python3 skills/xqc-mega-cook/scripts/validate_skill.py
 ```
-
-GitHub Actions runs the same offline validator on pushes and pull requests.
 
 ## Attribution and disclaimer
 
