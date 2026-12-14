@@ -1,0 +1,28 @@
+{
+  "name": "xqc-mega-cook",
+  "version": "1.0.0",
+  "description": "A high-energy game-development skill that turns rough ideas into playable, reference-driven prototypes with live tuning and safe agent orchestration.",
+  "author": {
+    "name": "kevindechang"
+  },
+  "license": "MIT",
+  "keywords": [
+    "xqc",
+    "vibecoding",
+    "megacook",
+    "swarm",
+    "codex",
+    "game-dev"
+  ],
+  "skills": "./skills/",
+  "homepage": "https://github.com/kevindechang/xqc-cook-mode",
+  "repository": "https://github.com/kevindechang/xqc-cook-mode",
+  "interface": {
+    "displayName": "xQc Mega-Cook",
+    "shortDescription": "High-energy game-dev skill for coding agents",
+    "longDescription": "Turn chaotic game ideas into playable prototypes. Preserve creative intent, ground work in references, tune gameplay live, and coordinate agents safely.",
+    "developerName": "kevindechang",
+    "category": "Productivity",
+    "capabilities": ["Write"]
+  }
+}
