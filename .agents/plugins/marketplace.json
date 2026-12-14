@@ -1,0 +1,20 @@
+{
+  "name": "xqc-mega-cook",
+  "interface": {
+    "displayName": "xQc Mega-Cook"
+  },
+  "plugins": [
+    {
+      "name": "xqc-mega-cook",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
